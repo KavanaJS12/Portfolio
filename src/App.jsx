@@ -3336,14 +3336,14 @@ const Portfolio = () => {
                   <Mail className="w-5 h-5 md:w-6 md:h-6" />
                   <span>Email Me</span>
                 </a>
-                <a 
+                {/* <a 
                   href="tel:+919148063021" 
                   className="group bg-white hover:bg-slate-50 text-slate-700 px-6 md:px-8 py-3 md:py-4 rounded-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-xl flex items-center justify-center space-x-2 md:space-x-3 text-base md:text-lg font-semibold border-2 border-slate-300"
                 >
                   <Phone className="w-5 h-5 md:w-6 md:h-6" />
                   <span className="hidden sm:inline">+91-9148063021</span>
                   <span className="sm:hidden">Call Me</span>
-                </a>
+                </a> */}
               </div>
               
               <div className="pt-4">
@@ -3653,7 +3653,7 @@ const Portfolio = () => {
                   </div>
                 </div>
                 
-                <div className="flex items-center space-x-4 bg-gradient-to-r from-green-50 to-emerald-50 p-4 rounded-xl border border-green-200">
+                {/* <div className="flex items-center space-x-4 bg-gradient-to-r from-green-50 to-emerald-50 p-4 rounded-xl border border-green-200">
                   <div className="bg-gradient-to-br from-green-500 to-emerald-600 text-white p-3 rounded-xl shadow-lg">
                     <Phone className="w-4 h-4 md:w-5 md:h-5" />
                   </div>
@@ -3661,7 +3661,7 @@ const Portfolio = () => {
                     <p className="font-semibold text-slate-800 text-sm md:text-base">Phone</p>
                     <p className="text-slate-600 text-sm md:text-base">+91-9148063021</p>
                   </div>
-                </div>
+                </div> */}
                 
                 <div className="flex items-center space-x-4 bg-gradient-to-r from-purple-50 to-pink-50 p-4 rounded-xl border border-purple-200">
                   <div className="bg-gradient-to-br from-purple-500 to-pink-600 text-white p-3 rounded-xl shadow-lg">
@@ -3708,14 +3708,14 @@ const Portfolio = () => {
                     <Mail className="w-4 h-4" />
                     <span>Send Email</span>
                   </a>
-                  <a 
+                  {/* <a 
                     href="tel:+919148063021" 
                     className="bg-white hover:bg-slate-50 text-slate-700 px-4 md:px-6 py-2 md:py-3 rounded-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-xl flex items-center justify-center space-x-2 text-sm md:text-base font-semibold border-2 border-slate-300"
                   >
                     <Phone className="w-4 h-4" />
                     <span className="hidden sm:inline">+91-9148063021</span>
                     <span className="sm:hidden">Call</span>
-                  </a>
+                  </a> */}
                 </div>
               </div>
             </div>
